@@ -1,6 +1,6 @@
 # Togio
 
-<img src="bilder/togio-logo.jpg" alt="Togios logotyp" width="425">
+<img src="bilder/togio-logo.jpg" alt="Togios logotyp" width="825">
 
 **Ett hem. Ett team.**
 
