@@ -46,6 +46,20 @@ Profilvyn bygger på en skärmbild från den lokala testversionen. Kontaktuppgif
 - **Registrera en insats.** Tryck på ett kort för att registrera sysslan. En felregistrering kan ångras från dagens historik.
 - **Följ veckan.** Veckoöversikten visar utförda insatser och planerat arbete. Veckans tillbakablick lyfter också hjälp inom hushållet, och periodöversikten visar utveckling över månad och år.
 
+### Veckans tillbakablick
+
+Familjen kan gå igenom veckan i fyra steg. Poängen i fördelningen bygger på registrerade sysslor och uppskattar deras belastning.
+
+| Tillsammans | Fördelningen |
+|---|---|
+| <img src="bilder/veckan-tillsammans.png" alt="Veckans gemensamma insatser, poäng, deltagare och hjälptillfällen" width="360"> | <img src="bilder/veckan-fordelning.png" alt="Vuxnas andelar av de registrerade poängen samt insatser och hjälptillfällen per person" width="360"> |
+
+| Extra applåd | Medaljer |
+|---|---|
+| <img src="bilder/veckan-extra-applad.png" alt="Preliminär poängplacering bland vuxna under en pågående vecka" width="360"> | <img src="bilder/veckan-medaljer.png" alt="Medaljsamling med utmärkelser för registrerade insatser och hjälp inom andras ansvar" width="360"> |
+
+Placeringarna i exemplet är preliminära eftersom veckan fortfarande pågår. Medaljsamlingen visar även milstolpar som kan tjänas in över flera veckor.
+
 ## Teknisk plattform
 
 | Del | Teknik och ansvar |
