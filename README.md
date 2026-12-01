@@ -20,6 +20,25 @@ Ta tvätten som exempel. En person kan ansvara för tvätten under veckan. Om n�
 
 *Familjeillustration från Togios välkomstvy.*
 
+## Så ser Togio ut
+
+| Välkomstvy | Inloggning | Min profil |
+|---|---|---|
+| <img src="bilder/valkomstvy.png" alt="Togios välkomstvy med val för att skapa konto eller logga in" width="230"> | <img src="bilder/inloggning.png" alt="Togios inloggningsvy med fält för mejladress och lösenord" width="230"> | <img src="bilder/profil-maskerad.png" alt="Togios profilvy med namn, avatarval och ingång till hushållsguiden" width="230"> |
+
+Profilvyn bygger på en skärmbild från den lokala testversionen. Kontaktuppgifterna har maskerats i den bearbetade bilden.
+
+### Hushållets vardag
+
+<img src="bilder/hushallet.png" alt="Hushållets startsida med registrering av sysslor och veckans elva insatser" width="650">
+
+*Startsidan samlar registrering av sysslor och en genväg till veckans översikt.*
+
+| Hushållets ansvar | Dagens insatser |
+|---|---|
+| <img src="bilder/mitt-ansvar.png" alt="Ansvarsområden med ansvarig person och registrerad hjälp från andra" width="320"> | <img src="bilder/dagens-insatser.png" alt="Dagens summering med antal insatser, deltagare och nyligen utförda sysslor" width="320"> |
+| Ansvarsvyn visar vem som ansvarar för varje område och vilka insatser andra har hjälpt till med. | Dagsvyn visar hur många som bidragit och vilka sysslor som registrerats. |
+
 ## Från hushåll till veckouppföljning
 
 - **Skapa hushållet.** Lägg till profiler, bostadens rum och husdjur. Uppgifterna styr vilka färdiga sysslokort som visas.
